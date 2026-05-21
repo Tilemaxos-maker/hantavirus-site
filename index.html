@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hantavirus - Πληροφορίες & Εξελίξεις</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f7fb;
+            color:#222;
+            line-height:1.7;
+        }
+
+        header{
+            background:linear-gradient(90deg,#0f4c81,#1d7dd8);
+            color:white;
+            padding:40px;
+            text-align:center;
+        }
+
+        header h1{
+            font-size:42px;
+            margin-bottom:10px;
+        }
+
+        header p{
+            font-size:18px;
+        }
+
+        nav{
+            background:#08345c;
+            padding:15px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:#ffd166;
+        }
+
+        .container{
+            width:90%;
+            max-width:1200px;
+            margin:auto;
+            padding:30px 0;
+        }
+
+        section{
+            background:white;
+            margin-bottom:30px;
+            padding:30px;
+            border-radius:12px;
+            box-shadow:0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        section h2{
+            color:#0f4c81;
+            margin-bottom:20px;
+            border-left:6px solid #1d7dd8;
+            padding-left:15px;
+            font-size:30px;
+        }
+
+        section p{
+            margin-bottom:15px;
+        }
+
+        .stats{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+            margin-top:20px;
+        }
+
+        .card{
+            background:#eaf3ff;
+            padding:20px;
+            border-radius:10px;
+            text-align:center;
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-5px);
+            background:#d6e9ff;
+        }
+
+        .card h3{
+            color:#0f4c81;
+            margin-bottom:10px;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            margin-top:20px;
+        }
+
+        table th, table td{
+            border:1px solid #ccc;
+            padding:12px;
+            text-align:center;
+        }
+
+        table th{
+            background:#0f4c81;
+            color:white;
+        }
+
+        ul{
+            margin-left:25px;
+            margin-top:10px;
+        }
+
+        footer{
+            background:#08345c;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:40px;
+        }
+
+        .warning{
+            background:#fff3cd;
+            border-left:6px solid #ffb703;
+            padding:20px;
+            margin-top:20px;
+            border-radius:8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>HANTAVIRUS</h1>
+        <p>Ενημέρωση για τον ιό, τα κρούσματα, τις χώρες και τις μεθόδους αντιμετώπισης</p>
+    </header>
+
+    <nav>
+        <a href="#about">Τι είναι</a>
+        <a href="#cases">Κρούσματα</a>
+        <a href="#countries">Χώρες</a>
+        <a href="#treatment">Θεραπεία</a>
+    </nav>
+
+    <div class="container">
+
+        <!-- ΤΙ ΕΙΝΑΙ -->
+        <section id="about">
+            <h2>Τι είναι ο Hantavirus</h2>
+
+            <p>
+                Ο Hantavirus είναι ένας επικίνδυνος ιός που μεταδίδεται κυρίως από τρωκτικά.
+                Οι άνθρωποι μπορούν να μολυνθούν μέσω επαφής με ούρα, σάλιο ή περιττώματα μολυσμένων ποντικών.
+            </p>
+
+            <p>
+                Ο ιός μπορεί να προκαλέσει σοβαρές αναπνευστικές ή νεφρικές επιπλοκές.
+                Τα συμπτώματα περιλαμβάνουν:
+            </p>
+
+            <ul>
+                <li>Πυρετό</li>
+                <li>Κόπωση</li>
+                <li>Μυϊκούς πόνους</li>
+                <li>Δυσκολία στην αναπνοή</li>
+                <li>Πονοκέφαλο</li>
+            </ul>
+
+            <div class="warning">
+                <strong>Προσοχή:</strong>
+                Σε περίπτωση έντονων συμπτωμάτων πρέπει να υπάρχει άμεση επικοινωνία με γιατρό ή νοσοκομείο.
+            </div>
+        </section>
+
+        <!-- ΚΡΟΥΣΜΑΤΑ -->
+        <section id="cases">
+            <h2>Εξελίξεις & Αριθμός Κρουσμάτων</h2>
+
+            <p>
+                Τα κρούσματα Hantavirus εμφανίζονται κυρίως σε περιοχές με αυξημένο πληθυσμό τρωκτικών.
+                Οι αριθμοί διαφέρουν κάθε χρόνο ανάλογα με τις καιρικές συνθήκες και την υγειονομική πρόληψη.
+            </p>
+
+            <div class="stats">
+
+                <div class="card">
+                    <h3>Βόρεια Αμερική</h3>
+                    <p>Περιστατικά κυρίως σε αγροτικές περιοχές.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Νότια Αμερική</h3>
+                    <p>Αυξημένα περιστατικά σε ορισμένες χώρες.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Ευρώπη</h3>
+                    <p>Κρούσματα σε δασικές και ορεινές περιοχές.</p>
+                </div>
+
+            </div>
+
+            <table>
+                <tr>
+                    <th>Χώρα</th>
+                    <th>Εκτιμώμενα Κρούσματα</th>
+                    <th>Κατάσταση</th>
+                </tr>
+
+                <tr>
+                    <td>ΗΠΑ</td>
+                    <td>Μέτρια</td>
+                    <td>Παρακολούθηση</td>
+                </tr>
+
+                <tr>
+                    <td>Αργεντινή</td>
+                    <td>Αυξημένα</td>
+                    <td>Προσοχή</td>
+                </tr>
+
+                <tr>
+                    <td>Γερμανία</td>
+                    <td>Χαμηλά</td>
+                    <td>Σταθερή</td>
+                </tr>
+
+                <tr>
+                    <td>Σουηδία</td>
+                    <td>Μέτρια</td>
+                    <td>Έλεγχος</td>
+                </tr>
+            </table>
+
+        </section>
+
+        <!-- ΧΩΡΕΣ -->
+        <section id="countries">
+            <h2>Χώρες με Περισσότερα Περιστατικά</h2>
+
+            <p>
+                Ορισμένες χώρες εμφανίζουν περισσότερα περιστατικά λόγω κλίματος,
+                περιβαλλοντικών συνθηκών και παρουσίας συγκεκριμένων ειδών τρωκτικών.
+            </p>
+
+            <ul>
+                <li>Ηνωμένες Πολιτείες</li>
+                <li>Καναδάς</li>
+                <li>Αργεντινή</li>
+                <li>Χιλή</li>
+                <li>Γερμανία</li>
+                <li>Φινλανδία</li>
+                <li>Σουηδία</li>
+            </ul>
+
+            <p>
+                Οι υγειονομικές αρχές παρακολουθούν συνεχώς τις εξελίξεις για την αποφυγή εξάπλωσης.
+            </p>
+        </section>
+
+        <!-- ΘΕΡΑΠΕΙΑ -->
+        <section id="treatment">
+            <h2>Μέθοδοι Αντιμετώπισης & Θεραπείας</h2>
+
+            <p>
+                Δεν υπάρχει συγκεκριμένη πλήρης θεραπεία για τον Hantavirus,
+                αλλά η έγκαιρη ιατρική φροντίδα αυξάνει σημαντικά τις πιθανότητες ανάρρωσης.
+            </p>
+
+            <ul>
+                <li>Άμεση νοσηλεία σε σοβαρές περιπτώσεις</li>
+                <li>Υποστήριξη αναπνοής</li>
+                <li>Παρακολούθηση οξυγόνου</li>
+                <li>Ενυδάτωση και ιατρική φροντίδα</li>
+                <li>Αποφυγή επαφής με τρωκτικά</li>
+            </ul>
+
+            <div class="warning">
+                <strong>Σημαντικό:</strong>
+                Η πρόληψη είναι ο καλύτερος τρόπος προστασίας.
+                Να χρησιμοποιούνται γάντια και μάσκες σε χώρους με πιθανή παρουσία τρωκτικών.
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>Ιστοσελίδα Ενημέρωσης για τον Hantavirus | HTML & CSS Design</p>
+    </footer>
+
+</body>
+</html>
